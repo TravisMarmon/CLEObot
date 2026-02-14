@@ -1,0 +1,31 @@
+{
+  "stream": {
+    "quality": 75,
+    "resolution": "1280x720",
+    "framerate": 15
+  },
+  "camera": {
+    "device": "/dev/video0",
+    "format": "mjpeg"
+  },
+  "modem": {
+    "port": "/dev/ttyUSB2",
+    "apn": "fast.t-mobile.com",
+    "baudRate": 115200
+  },
+  "inference": {
+    "modelPath": "./models",
+    "confidenceThreshold": 0.65,
+    "nmsThreshold": 0.45,
+    "threads": 2,
+    "useGPU": false
+  },
+  "server": {
+    "port": 3847,
+    "authToken": "change-this-token"
+  },
+  "controller": {
+    "port": 3848,
+    "monitorUrl": "ws://localhost:3847/control"
+  }
+}
